@@ -1,5 +1,5 @@
 {
-  "name": "@thirdstrandstudio/mcp-figma",
+  "name": "@iflow-mcp/mcp-figma",
   "version": "0.7.0",
   "description": "MCP server for figma",
   "license": "MIT",
